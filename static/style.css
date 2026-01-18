@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    background: #eaf4ec;
+    text-align: center;
+}
+
+.leaves {
+    margin: 20px;
+}
+
+.leaf {
+    background: #a8d5ba;
+    border: none;
+    border-radius: 50%;
+    padding: 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.leaf:hover {
+    background: #8fc9a3;
+}
+
+.chatbox {
+    margin: 20px;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #555;
+}
